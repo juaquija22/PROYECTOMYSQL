@@ -4,7 +4,7 @@ USE proyecto_inmobiliaria;
 
 
 -- =============================================================
---  BLOQUE 1 — ELIMINAR USUARIOS SI YA EXISTEN
+--  .BLOQUE 1 — ELIMINAR USUARIOS SI YA EXISTEN
 --  Evita error al re-ejecutar el script
 -- =============================================================
 
